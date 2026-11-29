@@ -49,16 +49,16 @@
 	grass_saturation = 0.6
 	min_rain_time = 12000
 	grass_colour = 0x8E8181
-	biome_temp_adjustment = -0.8
+	biome_temp_adjustment = -0.25
 	foliage_saturation = 0.6
 	birch_color = 0x8F925F
-	melt_percent = 0.0
+	melt_percent = 6.25
 	max_rain_time = 36000
 	season = "LATE_WINTER"
-	melt_rolls = 0
-	max_thunder_time = -1
+	melt_rolls = 1
+	max_thunder_time = 180000
 	foliage_colour = 0xA57070
-	min_thunder_time = -1
+	min_thunder_time = 0
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
 #melt_rolls should be 0 if blocks should not melt in that season.

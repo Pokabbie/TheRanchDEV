@@ -2,5 +2,9 @@
 	"firespreadtweaks": {
 		"collective_list": true,
 		"mod_config": true
+	},
+	"replantingcrops": {
+		"collective_list": true,
+		"mod_config": true
 	}
 }

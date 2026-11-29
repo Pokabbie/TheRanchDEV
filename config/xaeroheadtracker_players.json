@@ -1,4 +1,9 @@
 {
   "migrationNoticeShown": false,
-  "servers": {}
+  "servers": {
+    "ranchsmp.modrinth.gg": {
+      "showOthers": true,
+      "selected": {}
+    }
+  }
 }

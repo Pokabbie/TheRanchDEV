@@ -1,0 +1,14 @@
+{
+  "ranchutilities:creative_plains": {
+    "firstSeenTimestamp": 1794344451466,
+    "x": -6,
+    "z": -10,
+    "dimensionId": "ranchutilities:creative_superflat"
+  },
+  "biomesoplenty:prairie": {
+    "firstSeenTimestamp": 1794352739023,
+    "x": -7,
+    "z": -10,
+    "dimensionId": "minecraft:overworld"
+  }
+}

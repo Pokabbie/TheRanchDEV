@@ -1,0 +1,254 @@
+{
+  "minecraft:cold_ocean": {
+    "firstSeenTimestamp": 1794421831389,
+    "x": 379,
+    "z": 1284,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:snowy_slopes": {
+    "firstSeenTimestamp": 1794421919379,
+    "x": -394,
+    "z": 1334,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:forest": {
+    "firstSeenTimestamp": 1794421613451,
+    "x": 587,
+    "z": -215,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:taiga": {
+    "firstSeenTimestamp": 1794422041386,
+    "x": -555,
+    "z": 427,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:mystic_grove": {
+    "firstSeenTimestamp": 1794416428114,
+    "x": 14,
+    "z": 311,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:cold_desert": {
+    "firstSeenTimestamp": 1794422119382,
+    "x": -1763,
+    "z": -386,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:moor": {
+    "firstSeenTimestamp": 1794416436116,
+    "x": 113,
+    "z": 424,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:ominous_woods": {
+    "firstSeenTimestamp": 1794421973379,
+    "x": -482,
+    "z": 934,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:tundra": {
+    "firstSeenTimestamp": 1794422120388,
+    "x": -1755,
+    "z": -407,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:redwood_forest": {
+    "firstSeenTimestamp": 1794416414104,
+    "x": -35,
+    "z": 164,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:frozen_ocean": {
+    "firstSeenTimestamp": 1794422104390,
+    "x": -1652,
+    "z": -99,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:hot_springs": {
+    "firstSeenTimestamp": 1794422165381,
+    "x": -1768,
+    "z": -678,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:cherry_grove": {
+    "firstSeenTimestamp": 1794421603388,
+    "x": 447,
+    "z": -76,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:birch_forest": {
+    "firstSeenTimestamp": 1794421768377,
+    "x": 510,
+    "z": 101,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:seasonal_forest": {
+    "firstSeenTimestamp": 1794421654379,
+    "x": 735,
+    "z": -498,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:aspen_glade": {
+    "firstSeenTimestamp": 1794421657391,
+    "x": 789,
+    "z": -530,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:crag": {
+    "firstSeenTimestamp": 1794416441101,
+    "x": 164,
+    "z": 517,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:dappled_forest": {
+    "firstSeenTimestamp": 1794421854382,
+    "x": 384,
+    "z": 1622,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:prairie": {
+    "firstSeenTimestamp": 1794416413107,
+    "x": -33,
+    "z": 150,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:dark_forest": {
+    "firstSeenTimestamp": 1794421789383,
+    "x": 442,
+    "z": 556,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:river": {
+    "firstSeenTimestamp": 1794416403108,
+    "x": -26,
+    "z": 106,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:highland": {
+    "firstSeenTimestamp": 1794416837739,
+    "x": 99,
+    "z": 520,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:nether_wastes": {
+    "firstSeenTimestamp": 1794421266381,
+    "x": -56,
+    "z": 56,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:forested_field": {
+    "firstSeenTimestamp": 1794421819422,
+    "x": 398,
+    "z": 1023,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:stony_shore": {
+    "firstSeenTimestamp": 1794421910382,
+    "x": -237,
+    "z": 1414,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:snowy_plains": {
+    "firstSeenTimestamp": 1794422109385,
+    "x": -1716,
+    "z": -184,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:frozen_peaks": {
+    "firstSeenTimestamp": 1794421774386,
+    "x": 491,
+    "z": 230,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:field": {
+    "firstSeenTimestamp": 1794421817379,
+    "x": 422,
+    "z": 991,
+    "dimensionId": "minecraft:overworld"
+  },
+  "ars_nouveau:archwood_forest": {
+    "firstSeenTimestamp": 1794421608398,
+    "x": 522,
+    "z": -144,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:spider_nest": {
+    "firstSeenTimestamp": 1794421290381,
+    "x": -58,
+    "z": 57,
+    "dimensionId": "minecraft:overworld"
+  },
+  "ranchutilities:creative_plains": {
+    "firstSeenTimestamp": 1795560181643,
+    "x": -7,
+    "z": -20,
+    "dimensionId": "ranchutilities:creative_superflat"
+  },
+  "minecraft:crimson_forest": {
+    "firstSeenTimestamp": 1794421256384,
+    "x": -56,
+    "z": 57,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:bog": {
+    "firstSeenTimestamp": 1794422212379,
+    "x": -1782,
+    "z": -745,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:rocky_shrubland": {
+    "firstSeenTimestamp": 1794416435100,
+    "x": 107,
+    "z": 404,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:meadow": {
+    "firstSeenTimestamp": 1794421622386,
+    "x": 682,
+    "z": -345,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:grove": {
+    "firstSeenTimestamp": 1794421771381,
+    "x": 501,
+    "z": 165,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:maple_woods": {
+    "firstSeenTimestamp": 1794422053383,
+    "x": -776,
+    "z": 295,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:plains": {
+    "firstSeenTimestamp": 1794421618385,
+    "x": 623,
+    "z": -307,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:gravel_beach": {
+    "firstSeenTimestamp": 1794422058394,
+    "x": -875,
+    "z": 264,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:jade_cliffs": {
+    "firstSeenTimestamp": 1794416440109,
+    "x": 149,
+    "z": 502,
+    "dimensionId": "minecraft:overworld"
+  },
+  "biomesoplenty:grassland": {
+    "firstSeenTimestamp": 1794421804378,
+    "x": 507,
+    "z": 773,
+    "dimensionId": "minecraft:overworld"
+  },
+  "minecraft:pale_garden": {
+    "firstSeenTimestamp": 1794421797379,
+    "x": 515,
+    "z": 675,
+    "dimensionId": "minecraft:overworld"
+  }
+}

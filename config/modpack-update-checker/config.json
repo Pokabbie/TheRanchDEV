@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 9,
+  "currentVersion": "0.1.0",
+  "modpackName": "The Ranch S5",
+  "modpackAuthor": "Pokabbie",
+  "modpackReleaseType": "stable",
+  "updateCheckerId": "https://raw.githubusercontent.com/Pokabbie/TheRanchDEV/refs/heads/main/",
+  "advanced": {
+    "bccEnabled": false,
+    "expandButton": true,
+    "updateCheckerType": 2,
+    "retroWarning": true,
+    "modpackMods": []
+  }
+}

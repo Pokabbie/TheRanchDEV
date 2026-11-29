@@ -1,6 +1,18 @@
 [
   {
     "user": {
+      "type": "other",
+      "name": "Server"
+    },
+    "time": 1794505456236,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/tNOmitI5Gf"
+    }
+  },
+  {
+    "user": {
       "type": "player",
       "name": "Pokabbie",
       "uniqueId": "08450263-2ca4-43d0-b6a5-a15a1b0d7546"

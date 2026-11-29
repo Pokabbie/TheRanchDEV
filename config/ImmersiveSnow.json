@@ -2,7 +2,7 @@
   "minChunksToProcessPerTick": 1,
   "maxChunksToProcessPerTick": 10,
   "memoryDuration": 600,
-  "enableBetterDaysChangingDayNightCycle": true,
+  "enableBetterDaysChangingDayNightCycle": false,
   "betterDaysDaySpeed": 1.0,
   "betterDaysNightSpeed": 1.0
 }

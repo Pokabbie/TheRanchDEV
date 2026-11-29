@@ -416,9 +416,6 @@
 		#corpse:corpse mobGriefing
 		#Allowed Values: DEFAULT, TRUE, FALSE
 		"corpse:corpse" = "DEFAULT"
-		#skillcraft:target_dummy mobGriefing
-		#Allowed Values: DEFAULT, TRUE, FALSE
-		"skillcraft:target_dummy" = "DEFAULT"
 		#aeronautics:propeller_bearing_contraption mobGriefing
 		#Allowed Values: DEFAULT, TRUE, FALSE
 		"aeronautics:propeller_bearing_contraption" = "DEFAULT"
@@ -1259,12 +1256,18 @@
 		#twilightforest:yeti mobGriefing
 		#Allowed Values: DEFAULT, TRUE, FALSE
 		"twilightforest:yeti" = "DEFAULT"
+		#ribbits:ribbit mobGriefing
+		#Allowed Values: DEFAULT, TRUE, FALSE
+		"ribbits:ribbit" = "DEFAULT"
 		#xercapaint:canvas mobGriefing
 		#Allowed Values: DEFAULT, TRUE, FALSE
 		"xercapaint:canvas" = "DEFAULT"
 		#xercapaint:easel mobGriefing
 		#Allowed Values: DEFAULT, TRUE, FALSE
 		"xercapaint:easel" = "DEFAULT"
-		#ribbits:ribbit mobGriefing
+		#mcwfurnitures:chair mobGriefing
 		#Allowed Values: DEFAULT, TRUE, FALSE
-		"ribbits:ribbit" = "DEFAULT"
+		"mcwfurnitures:chair" = "DEFAULT"
+		#mcwfurnitures:couch mobGriefing
+		#Allowed Values: DEFAULT, TRUE, FALSE
+		"mcwfurnitures:couch" = "DEFAULT"

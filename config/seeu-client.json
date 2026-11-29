@@ -5,7 +5,7 @@
   "minimumProxyDistanceBlocks": 0,
   "maximumAnimationDistanceBlocks": 1024,
   "renderNameTags": true,
-  "disableVanillaFog": false,
+  "disableVanillaFog": true,
   "shareSelf": true,
   "shareMaximumDistanceBlocks": 1536
 }

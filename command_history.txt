@@ -1,50 +1,50 @@
-/cs progress
-/cs cancel
-/cs confirm
-/cs start minecraft:overworld
-/cs progress
-/csclient
-/csclient set reinject-on-join true
-/csclient inject_dh
-/cs corners
-/cs progress
-/tp 20000 100 20000
-/cs progress
-/defaultoptions saveKeys
-/sparkclient profiler start
-/sparkclient profiler open
-/spark profiler
-/spark profiler open
-/sparkclient profiler start
-/sparkclient profiler open
-/time set 0
-/ct hand
-/season set late_autumn
+/whitelist add Cammobi
+/afkfarm
+/restart 10
+/ms
+/msg TheFinnEffect you hate us
+/afkfarm
+/season set mid_spring
 /season set late_winter
-/season set late_summer
+/afkfarm
+/season set mid_winter
+/season set mid_summer
 /season set early_winter
 /season set mid_winter
 /season set late_winter
 /season set early_spring
-/season set mid_spring
 /season set mid_winter
-/season set mid_spring
+/season set early_spring
+/season set late_winter
+/season set early_spring
+/season set late_winter
+/season set early_spring
 /season set mid_winter
+/season set early_spring
+/season set late_winter
+/season set early_spring
+/season set late_winter
+/afkfarm
+/op KateSassage
+/afkfarm
 /season set mid_spring
-/time set 0
-/weather rain
-/weather thunder
-/locate structure #upfall:on_chronospire_maps
-/locate structure #upfall:on_pearl_aerie_maps
-/locate structure #upfall:on_shifting_vault_maps
-/locate structure #upfall:on_tilted_reliquary_maps
-/gamerule ssrdForceloadLimit
-/createlazytick list
-/create overlay
-/create
-/hostileskies spawnraid
-/hostileskies spawnraid hostile_skies:lookout_t1
-/hostileskies spawnraid hostile_skies:sky_reaver_t3
+/season set mid_summer
+/tick rate 200
+/tick rate 20
+/horse debug
+/whitelist add Cpt_BA
+/ct hand
 /sablecleanup
-/hostileskies spawnraid hostile_skies:hirdskip_t2
-/hostileskies spawnraid hostile_skies:graf_t2
+/ct hand
+/afkfarm
+/afkbot list
+/ct hand
+/afkfarm
+/ranch skillcraft setlvl 100 Pokabbie
+/ranch skillcraft setlvl 10 Pokabbie
+/afkfarm
+/afkbot list
+/afkbot add
+/afkbot add Pokabbie
+/afkbot remove_all
+/ct hand
